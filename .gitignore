@@ -1,0 +1,14 @@
+# Game data created at runtime (may contain player names)
+scores.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+._*
+.idea/
+.vscode/
